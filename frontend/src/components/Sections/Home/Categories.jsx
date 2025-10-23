@@ -15,7 +15,7 @@ function Categories() {
         <h5 className={"text-dim-gray font-semibold uppercase text-sm"}>
           Explore Trending Topics
         </h5>
-        {categories.length > 0 && (
+        {categories?.length > 0 && (
           <div
             className={
               "mt-8 w-full md:w-3/4 mx-auto flex flex-wrap justify-center gap-4"

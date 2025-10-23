@@ -100,7 +100,7 @@ function Footer() {
           <div>
             <h5 className={"sidebar-title"}>Categories</h5>
             <ul className={"mt-3 leading-8"}>
-              {categories.length > 0 &&
+              {categories?.length > 0 &&
                 categories?.map((category) => (
                   <Link to={`/categories/${category.slug}`} key={category._id}>
                     <li className={"footer-menu"}>{category.title}</li>
@@ -111,7 +111,7 @@ function Footer() {
           <div>
             <h5 className={"sidebar-title"}>Authors</h5>
             <ul className={"mt-3 leading-8"}>
-              {authors.length > 0 &&
+              {authors?.length > 0 &&
                 authors?.map((author) => (
                   <Link to={`/user/${author._id}`} key={author._id}>
                     <li className={"footer-menu"}>{author.username}</li>
